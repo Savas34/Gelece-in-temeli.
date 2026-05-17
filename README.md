@@ -1,2 +1,2 @@
-# Gelece-in-temeli.
+# Geleceğin-temeli.
 Başarmak zorundasın.
